@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: Please cite this research using the following metadata.
+title: 'Recursive Decimal Reverse-Coupling: Structural Invariance and Factor Preservation Through 34,816 Digits'
+authors:
+  - family-names: Stein
+    given-names: Richard
+version: 0.1.0-preprint
+date-released: 2026-11-27
